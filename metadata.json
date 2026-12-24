@@ -1,0 +1,49 @@
+{
+ "code": "00085",
+ "scene": "企业官网",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "困难",
+ "pid": "8364",
+ "title": "B1 Visual Coding 网站开发·企业官网·困难·#00085",
+ "topic": "一家电梯零部件企业的官网——参数表、部件类别（6 类：导轨/门机/曳引机/层门/限速器/缓冲器）与适用梯速（4 档：1.0~3.5 m/s）筛选、中英双语与询价表单。",
+ "topic_en": "An elevator components supplier website: spec table, part (guide rail/door operator/traction machine/landing door/speed governor/buffer) and rated speed (1.0-3.5 m/s) filters, bilingual UI and an inquiry form.",
+ "company": "锐升电梯部件有限公司",
+ "industry": "电梯零部件",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "F11"
+ ],
+ "keywords": [
+  "电梯零部件",
+  "导轨",
+  "门机",
+  "曳引机",
+  "层门",
+  "限速器",
+  "缓冲器"
+ ],
+ "data_rows": 24,
+ "data_fields": [
+  "code",
+  "name",
+  "f1",
+  "f2",
+  "price_fen",
+  "on_sale"
+ ]
+}

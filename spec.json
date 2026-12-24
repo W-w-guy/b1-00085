@@ -1,0 +1,87 @@
+{
+ "code": "00085",
+ "diff": "hard",
+ "price": 8580,
+ "ref": 11000,
+ "prefix": "EL-5-",
+ "unit": 1,
+ "industry": "电梯零部件",
+ "company": "锐升电梯部件有限公司",
+ "company_en": "Ruisheng Elevator Components Co., Ltd.",
+ "dim1_key": "part",
+ "dim1_zh": "部件类别",
+ "dim1_en": "Part",
+ "dim1": [
+  [
+   "导轨",
+   "Guide Rail"
+  ],
+  [
+   "门机",
+   "Door Operator"
+  ],
+  [
+   "曳引机",
+   "Traction Machine"
+  ],
+  [
+   "层门",
+   "Landing Door"
+  ],
+  [
+   "限速器",
+   "Speed Governor"
+  ],
+  [
+   "缓冲器",
+   "Buffer"
+  ]
+ ],
+ "dim2_key": "speed",
+ "dim2_zh": "适用梯速",
+ "dim2_en": "Rated Speed",
+ "dim2": [
+  [
+   "1.0-1.75m/s",
+   "1.0-1.75 m/s"
+  ],
+  [
+   "1.75-2.5m/s",
+   "1.75-2.5 m/s"
+  ],
+  [
+   "2.5-3.0m/s",
+   "2.5-3.0 m/s"
+  ],
+  [
+   "3.0-3.5m/s",
+   "3.0-3.5 m/s"
+  ]
+ ],
+ "nouns": [
+  [
+   "标准件",
+   "Standard Series"
+  ],
+  [
+   "加强型",
+   "Heavy-duty Series"
+  ],
+  [
+   "静音型",
+   "Silent Series"
+  ]
+ ],
+ "topic": "一家电梯零部件企业的官网——参数表、部件类别（6 类：导轨/门机/曳引机/层门/限速器/缓冲器）与适用梯速（4 档：1.0~3.5 m/s）筛选、中英双语与询价表单。",
+ "topic_en": "An elevator components supplier website: spec table, part (guide rail/door operator/traction machine/landing door/speed governor/buffer) and rated speed (1.0-3.5 m/s) filters, bilingual UI and an inquiry form.",
+ "keywords": [
+  "电梯零部件",
+  "导轨",
+  "门机",
+  "曳引机",
+  "层门",
+  "限速器",
+  "缓冲器"
+ ],
+ "pid": "8364"
+}
